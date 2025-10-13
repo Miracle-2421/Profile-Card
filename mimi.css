@@ -1,0 +1,71 @@
+#location{
+    color: rgb(106, 211, 21);
+}
+#container {
+    background-color:rgba(98, 102, 98, 0.808);
+    margin: 0 auto;
+    text-align: center;
+    width: 400px;
+    height: 550px;
+    border-radius: 15px;
+    padding-top: 50px;
+
+}
+.location{
+    color: yellowgreen;
+}
+#name {
+    padding-top: 20px;
+    color: white;
+    font-size: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+#body{
+    background-color:rgb(0, 0, 0);
+}
+#role{
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 14px;
+}
+#github{
+    background-color:rgb(50, 53, 50);
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    width: 400px;
+}
+#whatsapp{
+     background-color:rgb(50, 53, 50);
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    width: 400px;
+}
+#twitter{
+     background-color:rgb(50, 53, 50);
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    width: 400px;
+}
+#instagram{
+     background-color:rgb(50, 53, 50);
+    border-radius: 5px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    width: 400px;
+}
+#profile_picture{
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+}
+a{
+    text-decoration: none;
+    color:white;
+}
